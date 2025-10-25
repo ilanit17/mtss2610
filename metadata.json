@@ -1,0 +1,5 @@
+{
+  "name": "תוכנית עבודה מרובדת למפקחים האגף לחינוך יסודי",
+  "description": "An application to upload school data, analyze it, and generate intervention plans.",
+  "requestFramePermissions": []
+}
